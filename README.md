@@ -140,7 +140,8 @@ Automatic report-compliance scoring, a strategic task manager, a smart uploader,
 
 #### 🗂️ [Strategic Project Management Module](https://github.com/nourhanshaaban233-hub/power-platform-dataverse-solutions/tree/main/project-management-module)
 End-to-end Power Platform solution: intake → approval → milestones and tasks → revenue, KPIs and escalations.
-`22 Dataverse tables` `13 flows` `25k-line web resource`
+`22 Dataverse tables` `13 flows` `25k-line web resource`<br/>
+**[▶ Live prototype](https://nourhanshaaban233-hub.github.io/power-platform-dataverse-solutions/project-management-module/prototype.html)**
 
 </td>
 </tr>
@@ -156,7 +157,26 @@ Themes → objectives → strategies → tactics and POCs → approvals → proj
 
 #### 🏷️ [Enterprise Taxonomy App](https://github.com/nourhanshaaban233-hub/power-platform-dataverse-solutions/tree/main/enterprise-taxonomy-app)
 One governed master-data platform: organisation, clinical, process and KPI taxonomies, a semantic cube layer synced to a knowledge graph, and data-model governance.
-`~100 tables` `~40 mini-apps` `Approval workflows`
+`~100 tables` `~40 mini-apps` `Approval workflows`<br/>
+**[▶ Live prototype](https://nourhanshaaban233-hub.github.io/power-platform-dataverse-solutions/enterprise-taxonomy-app/prototype.html)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🏠 [Department Workspace Homepage](https://github.com/nourhanshaaban233-hub/sharepoint-m365-business-apps/tree/main/department-workspace-homepage)
+One data-driven SharePoint homepage for every department: a smart uploader that names and files reports, a due-date calendar, page analytics and executive compliance.
+`SharePoint` `Dataverse-driven` `Adoption analytics`<br/>
+**[▶ Live prototype](https://nourhanshaaban233-hub.github.io/sharepoint-m365-business-apps/department-workspace-homepage/prototype.html)**
+
+</td>
+<td width="50%" valign="top">
+
+#### 🖥️ Try the dashboards live
+Interactive HTML prototypes of five enterprise Power BI reports (synthetic data): click, cross-filter and drill through.
+`Projects portfolio` `Compliance` `Steering` `Teams activity`<br/>
+**[▶ Open the gallery](https://github.com/nourhanshaaban233-hub/power-bi-dashboards-portfolio/tree/main/enterprise-case-studies)**
 
 </td>
 </tr>
