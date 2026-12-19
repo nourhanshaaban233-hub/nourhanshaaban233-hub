@@ -12,6 +12,10 @@
   <a href="https://github.com/users/nourhanshaaban233-hub/projects/1"><img src="https://img.shields.io/badge/Roadmap-What's%20next-5A48C2?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio roadmap"/></a>
 </p>
 
+<p align="center">
+  🎓 <b>B.Sc. Data Science</b>, Alexandria University (CGPA 3.76) · 👩‍🏫 <b>Instructor</b> in data analysis (SQL, Python, Power BI, Tableau) · 🏅 <b>Andalusia Excellence Award</b>
+</p>
+
 ---
 
 ### 👩‍💻 About me
@@ -150,17 +154,6 @@ Sprints AI & ML Kaggle competition: transfer learning compared with a custom res
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
   <img src="https://img.shields.io/badge/Claude%20%7C%20LLMs-D97757?style=flat-square" alt="Claude and LLMs"/>
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
-</p>
-
----
-
-### 🏅 Highlights
-
-<p align="center">
-  <img src="https://img.shields.io/badge/🎓%20B.Sc.%20Data%20Science-Alexandria%20University%20·%20CGPA%203.76-0A7D70?style=for-the-badge" alt="B.Sc. Data Science"/>
-  <img src="https://img.shields.io/badge/🏆%20Sprints%20AI%20%26%20ML-6th%20place-C98A0B?style=for-the-badge" alt="6th place"/>
-  <img src="https://img.shields.io/badge/🏅%20Andalusia-Excellence%20Award-5A48C2?style=for-the-badge" alt="Andalusia Excellence Award"/>
-  <img src="https://img.shields.io/badge/👩‍🏫%20Instructor-SQL%20·%20Python%20·%20Power%20BI-E07A5F?style=for-the-badge" alt="Instructor"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:5A48C2,50:2C62A0,100:0A7D70" width="100%" alt=""/>
