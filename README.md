@@ -136,7 +136,13 @@ Automatic report-compliance scoring, a strategic task manager, a smart uploader,
 `Flask` `SharePoint REST` `SPFx`
 
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+
+#### 🗂️ [Strategic Project Management Module](https://github.com/nourhanshaaban233-hub/power-platform-dataverse-solutions/tree/main/project-management-module)
+End-to-end Power Platform solution: intake → approval → milestones and tasks → revenue, KPIs and escalations.
+`22 Dataverse tables` `13 flows` `25k-line web resource`
+
+</td>
 </tr>
 </table>
 
@@ -223,7 +229,7 @@ Interactive command-line explorer of bike-share usage in 3 US cities.
 | 🧠 | **NeoCortex** | Knowledge graph of KPIs, measures, filters and drivers that grounds AI agents |
 | 💬 | **OPD Intelligence Assistant** | Multi-agent LLM analytics (analyst · investigator · definer · summariser) over outpatient KPIs |
 | ⚙️ | **Operations Optimization DSS** | Forecasting + rules engine + OR-Tools optimisation with what-if analysis and human approval |
-| 🧩 | **Power Apps & Dataverse solutions** | Taxonomy web resources, canvas and data-management apps |
+| 🧩 | **More Power Apps & Dataverse solutions** | Taxonomy web resources, canvas and data-management apps |
 
 👉 Follow progress on the **[Portfolio Roadmap](https://github.com/users/nourhanshaaban233-hub/projects/1)**
 
