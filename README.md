@@ -51,7 +51,44 @@ flowchart LR
 
 ---
 
-### 🌟 Featured work
+### 🤖 AI agents & LLMs
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🤖 [AI Agent Skills for Enterprise Reporting](https://github.com/nourhanshaaban233-hub/ai-agent-skills-enterprise-reporting)
+Executive reports built from live Dataverse + SharePoint, with a 14-rule quality gate and anti-hallucination guard-rails.
+`LLM agents` `Dataverse` `87% of review feedback solved`
+
+</td>
+<td width="50%" valign="top">
+
+#### 📈 [Stock Prediction from Tweet Sentiment](https://github.com/nourhanshaaban233-hub/stock-price-prediction-tweet-sentiment)
+Tweet NLP pipeline → sentiment classifier → regression and GAN price models, plus a sentiment API.
+`NLP` `VADER · TextBlob` `0.82 accuracy`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 📰 [News Summarization with T5](https://github.com/nourhanshaaban233-hub/news-summarization-t5-transformer)
+Fine-tuned T5 transformer that summarises news articles.
+`Hugging Face` `PyTorch` `ROUGE-1 0.34`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🏷️ [POS Tagger · HMM + Viterbi](https://github.com/nourhanshaaban233-hub/part-of-speech-tagger-hmm-viterbi)
+Part-of-speech tagger built from scratch with a rule-based fallback.
+`HMM` `Viterbi` `97.1% accuracy`
+
+</td>
+</tr>
+</table>
+
+### 🧩 Microsoft 365, Power BI & Power Platform
 
 <table>
 <tr>
@@ -64,22 +101,6 @@ Daily Python → SQL Server pipeline (230K+ rows a month) and a Power BI composi
 </td>
 <td width="50%" valign="top">
 
-#### 🤖 [AI Agent Skills for Enterprise Reporting](https://github.com/nourhanshaaban233-hub/ai-agent-skills-enterprise-reporting)
-Executive reports built from live Dataverse + SharePoint, with a 14-rule quality gate and anti-hallucination guard-rails.
-`LLM agents` `Dataverse` `87% of review feedback solved`
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-#### 🌍 [Seismic Intelligence Platform](https://github.com/nourhanshaaban233-hub/disaster-damage-assessment-satellite-ai)
-🎓 Graduation project: Siamese U-Net building-damage maps from satellite imagery, plus earthquake magnitude and depth estimation.
-`PyTorch` `Computer vision` `F1 0.62 · 0.96 depth bands`
-
-</td>
-<td valign="top">
-
 #### 📊 [Power BI Portfolio](https://github.com/nourhanshaaban233-hub/power-bi-dashboards-portfolio)
 7 downloadable reports with walkthroughs, and 7 enterprise dashboard case studies.
 `DAX time intelligence` `Field parameters` `Star schemas`
@@ -87,14 +108,29 @@ Executive reports built from live Dataverse + SharePoint, with a 14-rule quality
 </td>
 </tr>
 <tr>
-<td valign="top">
+<td width="50%" valign="top">
 
 #### 🧩 [SharePoint & M365 Business Apps](https://github.com/nourhanshaaban233-hub/sharepoint-m365-business-apps)
 Automatic report-compliance scoring, a strategic task manager, a smart uploader, analytics and an SPFx command set.
 `Flask` `SharePoint REST` `SPFx`
 
 </td>
-<td valign="top">
+<td width="50%"></td>
+</tr>
+</table>
+
+### 🧠 Machine learning & data science
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🌍 [Seismic Intelligence Platform](https://github.com/nourhanshaaban233-hub/disaster-damage-assessment-satellite-ai)
+🎓 Graduation project: Siamese U-Net building-damage maps from satellite imagery, plus earthquake magnitude and depth estimation.
+`PyTorch` `Computer vision` `F1 0.62`
+
+</td>
+<td width="50%" valign="top">
 
 #### 🏆 [Scene Classification · 6th place](https://github.com/nourhanshaaban233-hub/scene-image-classification-cnn)
 Sprints AI & ML Kaggle competition: transfer learning compared with a custom residual CNN.
@@ -102,25 +138,60 @@ Sprints AI & ML Kaggle competition: transfer learning compared with a custom res
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🩻 [Breast Cancer Diagnosis](https://github.com/nourhanshaaban233-hub/breast-cancer-diagnosis-ml)
+Outlier treatment, LDA and a comparison of 6 classifiers.
+`scikit-learn` `LDA` `97.4% accuracy`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🕸️ [Email Social Network Analysis](https://github.com/nourhanshaaban233-hub/email-social-network-analysis)
+Graph analytics on a 265K-node email network: centrality and Louvain communities.
+`igraph` `Graph theory`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🎲 [Stochastic Simulation Models](https://github.com/nourhanshaaban233-hub/queue-and-inventory-simulation-monte-carlo)
+Call-centre queue, newsvendor inventory and a Markov-chain text generator.
+`Monte Carlo` `Operations research`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🧮 [Job Candidate Factor Analysis](https://github.com/nourhanshaaban233-hub/job-candidate-factor-analysis)
+12 candidate ratings reduced to 2 latent factors.
+`Factor analysis` `Statistics`
+
+</td>
+</tr>
 </table>
 
-<details>
-<summary><b>🧠 More machine learning, NLP & analytics projects</b></summary>
-<br/>
+### 📈 Data analysis
 
-| Project | Highlights |
-|---|---|
-| 📈 [stock-price-prediction-tweet-sentiment](https://github.com/nourhanshaaban233-hub/stock-price-prediction-tweet-sentiment) | Tweet NLP → sentiment classifier (0.82) → regression and GAN price models + sentiment API |
-| 🩻 [breast-cancer-diagnosis-ml](https://github.com/nourhanshaaban233-hub/breast-cancer-diagnosis-ml) | LDA + 6 classifiers · up to 97.4% accuracy |
-| 📰 [news-summarization-t5-transformer](https://github.com/nourhanshaaban233-hub/news-summarization-t5-transformer) | Fine-tuned T5 · ROUGE-1 0.34 |
-| 🏷️ [part-of-speech-tagger-hmm-viterbi](https://github.com/nourhanshaaban233-hub/part-of-speech-tagger-hmm-viterbi) | HMM + Viterbi from scratch · 97.1% accuracy |
-| 🕸️ [email-social-network-analysis](https://github.com/nourhanshaaban233-hub/email-social-network-analysis) | 265K-node graph: centrality, Louvain communities |
-| 🎲 [queue-and-inventory-simulation-monte-carlo](https://github.com/nourhanshaaban233-hub/queue-and-inventory-simulation-monte-carlo) | Call-centre queue, newsvendor inventory, Markov text generator |
-| 🧮 [job-candidate-factor-analysis](https://github.com/nourhanshaaban233-hub/job-candidate-factor-analysis) | 12 ratings → 2 latent factors |
-| 🩺 [patient-appointment-no-show-analysis](https://github.com/nourhanshaaban233-hub/patient-appointment-no-show-analysis) | 110K appointments: who misses visits and why |
-| 🚲 [us-bikeshare-data-explorer](https://github.com/nourhanshaaban233-hub/us-bikeshare-data-explorer) | Interactive CLI over 3 US cities |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-</details>
+#### 🩺 [Patient Appointment No-Shows](https://github.com/nourhanshaaban233-hub/patient-appointment-no-show-analysis)
+110K appointments: who misses medical visits, and what SMS reminders and lead time really tell us.
+`pandas` `EDA` `20.2% no-show rate`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🚲 [US Bikeshare Data Explorer](https://github.com/nourhanshaaban233-hub/us-bikeshare-data-explorer)
+Interactive command-line explorer of bike-share usage in 3 US cities.
+`Python` `pandas` `CLI`
+
+</td>
+</tr>
+</table>
 
 ---
 
