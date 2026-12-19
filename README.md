@@ -144,6 +144,16 @@ End-to-end Power Platform solution: intake → approval → milestones and tasks
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🎯 [Strategy Execution Cycle](https://github.com/nourhanshaaban233-hub/power-platform-dataverse-solutions/tree/main/strategy-execution-cycle)
+Themes → objectives → strategies → tactics and POCs → approvals → projects → governed KPIs → quarterly alignment, on one Dataverse platform.
+`Strategy governance` `~40 tables` `Business process design`
+
+</td>
+<td width="50%"></td>
+</tr>
 </table>
 
 ### 🧠 Machine learning & data science
