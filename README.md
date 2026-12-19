@@ -152,7 +152,13 @@ Themes → objectives → strategies → tactics and POCs → approvals → proj
 `Strategy governance` `~40 tables` `Business process design`
 
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+
+#### 🏷️ [Enterprise Taxonomy App](https://github.com/nourhanshaaban233-hub/power-platform-dataverse-solutions/tree/main/enterprise-taxonomy-app)
+One governed master-data platform: organisation, clinical, process and KPI taxonomies, a semantic cube layer synced to a knowledge graph, and data-model governance.
+`~100 tables` `~40 mini-apps` `Approval workflows`
+
+</td>
 </tr>
 </table>
 
