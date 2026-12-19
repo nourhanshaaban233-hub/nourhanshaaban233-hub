@@ -51,6 +51,27 @@ flowchart LR
 
 ---
 
+### 🛠️ Toolbox
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,anaconda,flask,js,ts,html,css,azure,powershell,git,github,vscode&perline=15" alt="Python, PyTorch, TensorFlow, scikit-learn, Anaconda, Flask, JavaScript, TypeScript, HTML, CSS, Azure, PowerShell, Git, GitHub, VS Code"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/Power%20Apps-742774?style=flat-square&logo=powerapps&logoColor=white" alt="Power Apps"/>
+  <img src="https://img.shields.io/badge/Dataverse-0B556A?style=flat-square" alt="Dataverse"/>
+  <img src="https://img.shields.io/badge/Power%20Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white" alt="Power Automate"/>
+  <img src="https://img.shields.io/badge/SharePoint%20%7C%20SPFx-038387?style=flat-square&logo=microsoftsharepoint&logoColor=white" alt="SharePoint"/>
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
+  <img src="https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/Claude%20%7C%20LLMs-D97757?style=flat-square" alt="Claude and LLMs"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+</p>
+
+---
+
 ### 🤖 AI agents & LLMs
 
 <table>
@@ -207,24 +228,5 @@ Interactive command-line explorer of bike-share usage in 3 US cities.
 👉 Follow progress on the **[Portfolio Roadmap](https://github.com/users/nourhanshaaban233-hub/projects/1)**
 
 ---
-
-### 🛠️ Toolbox
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,anaconda,flask,js,ts,html,css,azure,powershell,git,github,vscode&perline=15" alt="Python, PyTorch, TensorFlow, scikit-learn, Anaconda, Flask, JavaScript, TypeScript, HTML, CSS, Azure, PowerShell, Git, GitHub, VS Code"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
-  <img src="https://img.shields.io/badge/Power%20Apps-742774?style=flat-square&logo=powerapps&logoColor=white" alt="Power Apps"/>
-  <img src="https://img.shields.io/badge/Dataverse-0B556A?style=flat-square" alt="Dataverse"/>
-  <img src="https://img.shields.io/badge/Power%20Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white" alt="Power Automate"/>
-  <img src="https://img.shields.io/badge/SharePoint%20%7C%20SPFx-038387?style=flat-square&logo=microsoftsharepoint&logoColor=white" alt="SharePoint"/>
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
-  <img src="https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
-  <img src="https://img.shields.io/badge/Claude%20%7C%20LLMs-D97757?style=flat-square" alt="Claude and LLMs"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
-</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:5A48C2,50:2C62A0,100:0A7D70" width="100%" alt=""/>
