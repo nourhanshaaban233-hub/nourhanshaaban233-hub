@@ -189,8 +189,9 @@ Interactive HTML prototypes of five enterprise Power BI reports (synthetic data)
 <td width="50%" valign="top">
 
 #### 🌍 [Seismic Intelligence Platform](https://github.com/nourhanshaaban233-hub/disaster-damage-assessment-satellite-ai)
-🎓 Graduation project: Siamese U-Net building-damage maps from satellite imagery, plus earthquake magnitude and depth estimation.
-`PyTorch` `Computer vision` `F1 0.62`
+🎓 Graduation project. My part: a Siamese U-Net implemented layer by layer in PyTorch that turns before-and-after satellite images into building damage maps.
+`PyTorch` `Computer vision` `3.7M parameters` `320 epochs`<br/>
+**[▶ Live prototype](https://nourhanshaaban233-hub.github.io/disaster-damage-assessment-satellite-ai/prototype/)** · [Network layer by layer](https://github.com/nourhanshaaban233-hub/disaster-damage-assessment-satellite-ai/blob/main/docs/model-architecture.md)
 
 </td>
 <td width="50%" valign="top">
