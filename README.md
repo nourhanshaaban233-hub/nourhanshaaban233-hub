@@ -262,7 +262,7 @@ Interactive command-line explorer of bike-share usage in 3 US cities.
 
 | | Project | What it is |
 |---|---|---|
-| 🧠 | **NeoCortex** | Knowledge graph of KPIs, measures, filters and drivers that grounds AI agents |
+| 🧠 | **NeoCortex** *(team project, contributor)* | Shared knowledge graph of KPIs, measures, filters and drivers that grounds AI agents |
 | 💬 | **OPD Intelligence Assistant** | Multi-agent LLM analytics (analyst · investigator · definer · summariser) over outpatient KPIs |
 | ⚙️ | **Operations Optimization DSS** | Forecasting + rules engine + OR-Tools optimisation with what-if analysis and human approval |
 | 🧩 | **More Power Apps & Dataverse solutions** | Taxonomy web resources, canvas and data-management apps |
