@@ -48,6 +48,7 @@ The demos run in your browser, nothing to install. The business demos use synthe
 | Project | What it does | Result |
 |:--|:--|:--|
 | **[AI Agent Skills for Enterprise Reporting](https://github.com/nourhanshaaban233-hub/ai-agent-skills-enterprise-reporting)** | Executive reports from live Dataverse and SharePoint, with a 14-rule quality gate and anti-hallucination guard-rails | 87% of review feedback solved |
+| **[OPD Intelligence Assistant](https://github.com/nourhanshaaban233-hub/opd-intelligence-assistant)** | Four AI agents and 16 tools that explain hospital outpatient results in plain words, and check every number in the answer | [Live demo](https://nourhanshaaban233-hub.github.io/opd-intelligence-assistant/prototype/) |
 | **[Stock Prediction from Tweet Sentiment](https://github.com/nourhanshaaban233-hub/stock-price-prediction-tweet-sentiment)** | Tweet NLP pipeline, sentiment classifier, regression and GAN price models, and a sentiment API. The test showed tweets did not improve the price forecast | 82% agreement with VADER on 16,159 tweets |
 | **[News Summarization with T5](https://github.com/nourhanshaaban233-hub/news-summarization-t5-transformer)** | Fine-tuned T5 transformer that summarises news articles | ROUGE-1 0.34 |
 | **[POS Tagger, HMM and Viterbi](https://github.com/nourhanshaaban233-hub/part-of-speech-tagger-hmm-viterbi)** | Part-of-speech tagger built from scratch with a rule-based fallback | 95.3% on 20,366 words |
@@ -87,7 +88,6 @@ The demos run in your browser, nothing to install. The business demos use synthe
 | Project | What it is |
 |:--|:--|
 | **NeoCortex** (team project, contributor) | Shared knowledge graph of KPIs, measures, filters and drivers that grounds AI agents |
-| **OPD Intelligence Assistant** | Multi-agent LLM analytics (analyst, investigator, definer, summariser) over outpatient KPIs |
 | **Operations Optimization DSS** | Forecasting, a rules engine and OR-Tools optimisation with what-if analysis and human approval |
 | **More Power Apps and Dataverse solutions** | Taxonomy web resources, canvas and data-management apps |
 
