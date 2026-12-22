@@ -48,7 +48,7 @@ The demos run in your browser, nothing to install. The business demos use synthe
 | Project | What it does | Result |
 |:--|:--|:--|
 | **[AI Agent Skills for Enterprise Reporting](https://github.com/nourhanshaaban233-hub/ai-agent-skills-enterprise-reporting)** | Executive reports from live Dataverse and SharePoint, with a 14-rule quality gate and anti-hallucination guard-rails | 87% of review feedback solved |
-| **[Stock Prediction from Tweet Sentiment](https://github.com/nourhanshaaban233-hub/stock-price-prediction-tweet-sentiment)** | Tweet NLP pipeline, sentiment classifier, regression and GAN price models, and a sentiment API | 0.82 accuracy |
+| **[Stock Prediction from Tweet Sentiment](https://github.com/nourhanshaaban233-hub/stock-price-prediction-tweet-sentiment)** | Tweet NLP pipeline, sentiment classifier, regression and GAN price models, and a sentiment API. The test showed tweets did not improve the price forecast | 82% agreement with VADER on 16,159 tweets |
 | **[News Summarization with T5](https://github.com/nourhanshaaban233-hub/news-summarization-t5-transformer)** | Fine-tuned T5 transformer that summarises news articles | ROUGE-1 0.34 |
 | **[POS Tagger, HMM and Viterbi](https://github.com/nourhanshaaban233-hub/part-of-speech-tagger-hmm-viterbi)** | Part-of-speech tagger built from scratch with a rule-based fallback | 95.3% on 20,366 words |
 
@@ -70,17 +70,17 @@ The demos run in your browser, nothing to install. The business demos use synthe
 |:--|:--|:--|
 | **[Seismic Intelligence Platform](https://github.com/nourhanshaaban233-hub/disaster-damage-assessment-satellite-ai)** | Graduation project. My part: a Siamese U-Net in PyTorch that turns before-and-after satellite images into damage maps ([layer by layer](https://github.com/nourhanshaaban233-hub/disaster-damage-assessment-satellite-ai/blob/main/docs/model-architecture.md)) | 3.7M parameters. [Live demo](https://nourhanshaaban233-hub.github.io/disaster-damage-assessment-satellite-ai/prototype/) |
 | **[Scene Classification](https://github.com/nourhanshaaban233-hub/scene-image-classification-cnn)** | Transfer learning compared with a custom residual CNN, in the Sprints AI and ML Kaggle competition | 6th place, 0.86 accuracy |
-| **[Breast Cancer Diagnosis](https://github.com/nourhanshaaban233-hub/breast-cancer-diagnosis-ml)** | Outlier treatment, LDA and a comparison of 6 classifiers | 97.4% accuracy |
+| **[Breast Cancer Diagnosis](https://github.com/nourhanshaaban233-hub/breast-cancer-diagnosis-ml)** | Outlier treatment, LDA and a comparison of 6 classifiers | 97.4% on 114 tumours, 96.7% over 200 repeat tests |
 | **[Email Social Network Analysis](https://github.com/nourhanshaaban233-hub/email-social-network-analysis)** | Centrality and Louvain communities with igraph | 265K-node network |
-| **[Stochastic Simulation Models](https://github.com/nourhanshaaban233-hub/queue-and-inventory-simulation-monte-carlo)** | Call-centre queue, newsvendor inventory and a Markov-chain text generator | Monte Carlo |
-| **[Job Candidate Factor Analysis](https://github.com/nourhanshaaban233-hub/job-candidate-factor-analysis)** | 12 candidate ratings reduced to their latent factors | 2 factors |
+| **[Stochastic Simulation Models](https://github.com/nourhanshaaban233-hub/queue-and-inventory-simulation-monte-carlo)** | Call-centre queue, newsvendor inventory and a Markov-chain text generator | Operator busy 52% of the hour |
+| **[Job Candidate Factor Analysis](https://github.com/nourhanshaaban233-hub/job-candidate-factor-analysis)** | What interviewers really judge, behind 12 candidate ratings | 2 factors explain 66% |
 
 ### Data analysis
 
 | Project | What it does | Result |
 |:--|:--|:--|
 | **[Patient Appointment No-Shows](https://github.com/nourhanshaaban233-hub/patient-appointment-no-show-analysis)** | Who misses medical visits, and what SMS reminders and lead time really tell us | 110K appointments, 20.2% no-show rate |
-| **[US Bikeshare Data Explorer](https://github.com/nourhanshaaban233-hub/us-bikeshare-data-explorer)** | Interactive command-line explorer of bike-share usage | 3 US cities |
+| **[US Bikeshare Data Explorer](https://github.com/nourhanshaaban233-hub/us-bikeshare-data-explorer)** | Interactive explorer that shows when, where and how long people ride | 900,000 trips, peaks at 8 am and 5 pm |
 
 ### Currently building
 
