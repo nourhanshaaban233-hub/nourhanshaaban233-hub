@@ -50,7 +50,7 @@ The demos run in your browser, nothing to install. The business demos use synthe
 | **[AI Agent Skills for Enterprise Reporting](https://github.com/nourhanshaaban233-hub/ai-agent-skills-enterprise-reporting)** | Executive reports from live Dataverse and SharePoint, with a 14-rule quality gate and anti-hallucination guard-rails | 87% of review feedback solved |
 | **[Stock Prediction from Tweet Sentiment](https://github.com/nourhanshaaban233-hub/stock-price-prediction-tweet-sentiment)** | Tweet NLP pipeline, sentiment classifier, regression and GAN price models, and a sentiment API | 0.82 accuracy |
 | **[News Summarization with T5](https://github.com/nourhanshaaban233-hub/news-summarization-t5-transformer)** | Fine-tuned T5 transformer that summarises news articles | ROUGE-1 0.34 |
-| **[POS Tagger, HMM and Viterbi](https://github.com/nourhanshaaban233-hub/part-of-speech-tagger-hmm-viterbi)** | Part-of-speech tagger built from scratch with a rule-based fallback | 97.1% accuracy |
+| **[POS Tagger, HMM and Viterbi](https://github.com/nourhanshaaban233-hub/part-of-speech-tagger-hmm-viterbi)** | Part-of-speech tagger built from scratch with a rule-based fallback | 95.3% on 20,366 words |
 
 ### Microsoft 365, Power BI and Power Platform
 
