@@ -1,59 +1,58 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Nourhan Aly El-Deweek, Senior Data Solutions Architect. I turn messy enterprise data into decisions people trust."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/hero-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Nourhan Aly El-Deweek. I turn messy enterprise data into decisions people trust. Senior Data Solutions Architect, healthcare. Alexandria, Egypt."></picture>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/nourhan-aly-el-deweek-09853a221"><img src="assets/badges/linkedin.svg" alt="LinkedIn"></a>
-  <a href="mailto:nourhanshaaban233@gmail.com"><img src="assets/badges/email.svg" alt="Email"></a>
-  <a href="https://github.com/users/nourhanshaaban233-hub/projects/1"><img src="assets/badges/roadmap.svg" alt="Roadmap"></a>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/proof-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/proof-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/proof-dark.svg"><img src="assets/proof-light.svg" width="100%" alt="About 100 tables in one governed master-data app. 0.03% reconciliation gap, service to billing. 13 flows running the project management module. 14 rules an AI report must pass before release."></picture>
+
+<p>
+  <a href="https://www.linkedin.com/in/nourhan-aly-el-deweek-09853a221"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" height="44" alt="LinkedIn"></picture></a>
+  <a href="mailto:nourhanshaaban233@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><img src="assets/button-email-light.svg" height="44" alt="Email"></picture></a>
+  <a href="https://github.com/users/nourhanshaaban233-hub/projects/1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-roadmap-dark.svg"><img src="assets/button-roadmap-light.svg" height="44" alt="Roadmap"></picture></a>
 </p>
 
-<p align="center">
-  <b>B.Sc. Data Science</b>, Alexandria University (CGPA 3.76) · <b>Instructor</b> in data analysis (SQL, Python, Power BI, Tableau) · <b>Andalusia Excellence Award</b>
-</p>
+**Andalusia Excellence Award** · **B.Sc. Data Science**, Alexandria University (CGPA 3.76) · **Instructor** in data analysis (SQL, Python, Power BI, Tableau)
 
-### About me
+## What I build
 
-I'm the architect behind the data platform a **multi-entity healthcare group** runs on, across hospitals in **Egypt and KSA**. I design the models, the governance and the AI that sit on top:
+I'm the architect behind the data platform a **multi-entity healthcare group** runs on, across hospitals in **Egypt and KSA**.
 
-- **Enterprise data architecture**: Dataverse models, master data, semantic layers and KPI catalogues
-- **BI that people trust**: Power BI composite models, DAX at scale and reconciled numbers
-- **Power Platform and M365**: Power Apps, SharePoint and Teams governance, SPFx and automation
-- **Governed AI**: LLM agents that answer from approved measures in a knowledge graph, not guesses
+| Area | What I do | Tools |
+|:--|:--|:--|
+| **Data** | Dataverse models, master data, semantic layers and KPI catalogues | Dataverse, SQL Server, Python, Azure, PowerShell |
+| **BI** | Composite models, DAX at scale and numbers that reconcile | Power BI, DAX, Power Query, Tableau |
+| **Apps** | Power Apps, SharePoint and Teams governance, SPFx and automation | Power Apps, Power Automate, SPFx, TypeScript, Flask, Streamlit |
+| **AI** | LLM agents that answer from approved measures in a knowledge graph, not guesses | Claude, LangChain, Neo4j, PyTorch, TensorFlow, scikit-learn |
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/how-it-fits-dark.svg"><img src="assets/how-it-fits-light.svg" width="100%" alt="How the work fits together: sources, pipelines, governed model, then Power BI, Power Apps and AI agents, then decisions"></picture>
-
-### Toolbox
-
-<p align="center"><img src="assets/toolbox.svg" alt="Python, PyTorch, TensorFlow, scikit-learn, Anaconda, Flask, JavaScript, TypeScript, HTML, CSS, Azure, PowerShell, Git, GitHub, VS Code"></p>
-<p align="center">
-  <img src="assets/badges/power-bi.svg" alt="Power BI"> <img src="assets/badges/power-apps.svg" alt="Power Apps"> <img src="assets/badges/dataverse.svg" alt="Dataverse"> <img src="assets/badges/power-automate.svg" alt="Power Automate"> <img src="assets/badges/sharepoint.svg" alt="SharePoint and SPFx"> <img src="assets/badges/sql-server.svg" alt="SQL Server"> <img src="assets/badges/neo4j.svg" alt="Neo4j"> <img src="assets/badges/langchain.svg" alt="LangChain"> <img src="assets/badges/llms.svg" alt="Claude and LLMs"> <img src="assets/badges/streamlit.svg" alt="Streamlit">
-</p>
-
-### Selected work
+## Selected work
 
 The demos run in your browser, nothing to install. The business demos use synthetic data only.
 
 <p align="center">
-  <a href="https://nourhanshaaban233-hub.github.io/power-bi-dashboards-portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-power-bi-dark.svg"><img src="assets/card-power-bi-light.svg" width="412" alt="Power BI dashboards, live: five enterprise reports as web prototypes"></picture></a>
-  <a href="https://nourhanshaaban233-hub.github.io/power-platform-dataverse-solutions/project-management-module/prototype.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-project-module-dark.svg"><img src="assets/card-project-module-light.svg" width="412" alt="Strategic Project Management: 22 Dataverse tables, live demo"></picture></a>
-  <a href="https://nourhanshaaban233-hub.github.io/power-platform-dataverse-solutions/enterprise-taxonomy-app/prototype.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-taxonomy-dark.svg"><img src="assets/card-taxonomy-light.svg" width="412" alt="Enterprise Taxonomy App: about 100 tables and 40 mini-apps, live demo"></picture></a>
-  <a href="https://github.com/nourhanshaaban233-hub/power-bi-dashboards-portfolio/tree/main/service-leakage-pipeline-semantic-model"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-leakage-dark.svg"><img src="assets/card-leakage-light.svg" width="412" alt="Service Leakage Pipeline: 0.03% reconciliation gap"></picture></a>
-  <a href="https://github.com/nourhanshaaban233-hub/ai-agent-skills-enterprise-reporting"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ai-agents-dark.svg"><img src="assets/card-ai-agents-light.svg" width="412" alt="AI Agents for Executive Reports: 87% of review feedback solved"></picture></a>
-  <a href="https://nourhanshaaban233-hub.github.io/disaster-damage-assessment-satellite-ai/prototype/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-seismic-dark.svg"><img src="assets/card-seismic-light.svg" width="412" alt="Satellite Damage Assessment: Siamese U-Net with 3.7M parameters, live demo"></picture></a>
+  <a href="https://nourhanshaaban233-hub.github.io/power-bi-dashboards-portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-power-bi-dark.svg"><img src="assets/card-power-bi-light.svg" width="412" alt="Power BI Dashboards: 5 live dashboards. Open the demo"></picture></a>
+  <a href="https://nourhanshaaban233-hub.github.io/power-platform-dataverse-solutions/project-management-module/prototype.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-project-module-dark.svg"><img src="assets/card-project-module-light.svg" width="412" alt="Strategic Project Management: 22 tables, 13 flows. Open the demo"></picture></a>
+  <a href="https://github.com/nourhanshaaban233-hub/power-bi-dashboards-portfolio/tree/main/service-leakage-pipeline-semantic-model"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-leakage-dark.svg"><img src="assets/card-leakage-light.svg" width="412" alt="Service Leakage Pipeline: 0.03% reconciliation gap. See the project"></picture></a>
+  <a href="https://github.com/nourhanshaaban233-hub/ai-agent-skills-enterprise-reporting"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ai-agents-dark.svg"><img src="assets/card-ai-agents-light.svg" width="412" alt="AI Agents for Executive Reports: 14-rule quality gate. See the project"></picture></a>
+  <a href="https://nourhanshaaban233-hub.github.io/power-platform-dataverse-solutions/enterprise-taxonomy-app/prototype.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-taxonomy-dark.svg"><img src="assets/card-taxonomy-light.svg" width="412" alt="Enterprise Taxonomy App: about 100 tables, about 40 mini-apps. Open the demo"></picture></a>
+  <a href="https://nourhanshaaban233-hub.github.io/disaster-damage-assessment-satellite-ai/prototype/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-seismic-dark.svg"><img src="assets/card-seismic-light.svg" width="412" alt="Satellite Damage Assessment: 0.74 F1 for finding buildings. Open the demo"></picture></a>
 </p>
 
 ## All projects
 
-### AI agents and LLMs
+<details open>
+<summary><b>AI agents and LLMs</b> · 5 projects</summary>
+<br>
 
 | Project | What it does | Result |
 |:--|:--|:--|
-| **[AI Agent Skills for Enterprise Reporting](https://github.com/nourhanshaaban233-hub/ai-agent-skills-enterprise-reporting)** | Executive reports from live Dataverse and SharePoint, with a 14-rule quality gate and anti-hallucination guard-rails | 87% of review feedback solved |
+| **[AI Agent Skills for Enterprise Reporting](https://github.com/nourhanshaaban233-hub/ai-agent-skills-enterprise-reporting)** | Executive reports from live Dataverse and SharePoint, with anti-hallucination guard-rails | 14-rule quality gate |
 | **[OPD Intelligence Assistant](https://github.com/nourhanshaaban233-hub/opd-intelligence-assistant)** | Four AI agents and 16 tools that explain hospital outpatient results in plain words, and check every number in the answer | [Live demo](https://nourhanshaaban233-hub.github.io/opd-intelligence-assistant/prototype/) |
 | **[Stock Prediction from Tweet Sentiment](https://github.com/nourhanshaaban233-hub/stock-price-prediction-tweet-sentiment)** | Tweet NLP pipeline, sentiment classifier, regression and GAN price models, and a sentiment API. The test showed tweets did not improve the price forecast | 82% agreement with VADER on 16,159 tweets |
 | **[News Summarization with T5](https://github.com/nourhanshaaban233-hub/news-summarization-t5-transformer)** | Fine-tuned T5 transformer that summarises news articles | ROUGE-1 0.34 |
 | **[POS Tagger, HMM and Viterbi](https://github.com/nourhanshaaban233-hub/part-of-speech-tagger-hmm-viterbi)** | Part-of-speech tagger built from scratch with a rule-based fallback | 95.3% on 20,366 words |
 
-### Microsoft 365, Power BI and Power Platform
+</details>
+
+<details>
+<summary><b>Microsoft 365, Power BI and Power Platform</b> · 7 projects</summary>
+<br>
 
 | Project | What it does | Result |
 |:--|:--|:--|
@@ -65,30 +64,37 @@ The demos run in your browser, nothing to install. The business demos use synthe
 | **[Department Workspace Homepage](https://github.com/nourhanshaaban233-hub/sharepoint-m365-business-apps/tree/main/department-workspace-homepage)** | One data-driven SharePoint homepage for every department: smart uploader, due-date calendar, page analytics | [Live demo](https://nourhanshaaban233-hub.github.io/sharepoint-m365-business-apps/department-workspace-homepage/prototype.html) |
 | **[SharePoint and M365 Business Apps](https://github.com/nourhanshaaban233-hub/sharepoint-m365-business-apps)** | Automatic report-compliance scoring, strategic task manager, smart uploader and an SPFx command set | Flask, SharePoint REST, SPFx |
 
-### Machine learning and data science
+</details>
+
+<details>
+<summary><b>Machine learning and data science</b> · 6 projects</summary>
+<br>
 
 | Project | What it does | Result |
 |:--|:--|:--|
-| **[Seismic Intelligence Platform](https://github.com/nourhanshaaban233-hub/disaster-damage-assessment-satellite-ai)** | Graduation project. My part: a Siamese U-Net in PyTorch that turns before-and-after satellite images into damage maps ([layer by layer](https://github.com/nourhanshaaban233-hub/disaster-damage-assessment-satellite-ai/blob/main/docs/model-architecture.md)) | 3.7M parameters. [Live demo](https://nourhanshaaban233-hub.github.io/disaster-damage-assessment-satellite-ai/prototype/) |
+| **[Seismic Intelligence Platform](https://github.com/nourhanshaaban233-hub/disaster-damage-assessment-satellite-ai)** | Graduation project. My part: a Siamese U-Net in PyTorch that turns before-and-after satellite images into damage maps ([layer by layer](https://github.com/nourhanshaaban233-hub/disaster-damage-assessment-satellite-ai/blob/main/docs/model-architecture.md)) | 0.74 F1 finding buildings, 0.60 grading damage. [Live demo](https://nourhanshaaban233-hub.github.io/disaster-damage-assessment-satellite-ai/prototype/) |
 | **[Scene Classification](https://github.com/nourhanshaaban233-hub/scene-image-classification-cnn)** | Transfer learning compared with a custom residual CNN, in the Sprints AI and ML Kaggle competition | 6th place, 0.86 accuracy |
 | **[Breast Cancer Diagnosis](https://github.com/nourhanshaaban233-hub/breast-cancer-diagnosis-ml)** | Outlier treatment, LDA and a comparison of 6 classifiers | 97.4% on 114 tumours, 96.7% over 200 repeat tests |
 | **[Email Social Network Analysis](https://github.com/nourhanshaaban233-hub/email-social-network-analysis)** | Centrality and Louvain communities with igraph | 265K-node network |
 | **[Stochastic Simulation Models](https://github.com/nourhanshaaban233-hub/queue-and-inventory-simulation-monte-carlo)** | Call-centre queue, newsvendor inventory and a Markov-chain text generator | Operator busy 52% of the hour |
 | **[Job Candidate Factor Analysis](https://github.com/nourhanshaaban233-hub/job-candidate-factor-analysis)** | What interviewers really judge, behind 12 candidate ratings | 2 factors explain 66% |
 
-### Data analysis
+</details>
+
+<details>
+<summary><b>Data analysis</b> · 2 projects</summary>
+<br>
 
 | Project | What it does | Result |
 |:--|:--|:--|
 | **[Patient Appointment No-Shows](https://github.com/nourhanshaaban233-hub/patient-appointment-no-show-analysis)** | Who misses medical visits, and what SMS reminders and lead time really tell us | 110K appointments, 20.2% no-show rate |
 | **[US Bikeshare Data Explorer](https://github.com/nourhanshaaban233-hub/us-bikeshare-data-explorer)** | Interactive explorer that shows when, where and how long people ride | 900,000 trips, peaks at 8 am and 5 pm |
 
-### Currently building
+</details>
 
-| Project | What it is |
-|:--|:--|
-| **NeoCortex** (team project, contributor) | Shared knowledge graph of KPIs, measures, filters and drivers that grounds AI agents |
-| **Operations Optimization DSS** | Forecasting, a rules engine and OR-Tools optimisation with what-if analysis and human approval |
-| **More Power Apps and Dataverse solutions** | Taxonomy web resources, canvas and data-management apps |
+## Building now
+
+- **NeoCortex** (team project, contributor): a shared knowledge graph of KPIs, measures, filters and drivers that grounds AI agents
+- **Operations Optimization DSS**: forecasting, a rules engine and OR-Tools optimisation, with what-if analysis and human approval
 
 Follow progress on the **[Portfolio Roadmap](https://github.com/users/nourhanshaaban233-hub/projects/1)**.
