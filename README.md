@@ -1,16 +1,16 @@
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/hero-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Nourhan Aly El-Deweek. I turn messy enterprise data into decisions people trust. Senior Data Solutions Architect, healthcare. Alexandria, Egypt."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/banner-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Nourhan Aly El-Deweek. I turn messy enterprise data into decisions people trust. Senior Data Solutions Architect, healthcare. Alexandria, Egypt."></picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nourhan-aly-el-deweek-09853a221"><img src="assets/badges/linkedin.svg" alt="LinkedIn"></a>
-  <a href="mailto:nourhanshaaban233@gmail.com"><img src="assets/badges/email.svg" alt="Email"></a>
-  <a href="https://github.com/users/nourhanshaaban233-hub/projects/1"><img src="assets/badges/roadmap.svg" alt="Roadmap"></a>
+  <a href="https://www.linkedin.com/in/nourhan-aly-el-deweek-09853a221"><img src="assets/badges/link-linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:nourhanshaaban233@gmail.com"><img src="assets/badges/link-email.svg" alt="Email"></a>
+  <a href="https://github.com/users/nourhanshaaban233-hub/projects/1"><img src="assets/badges/link-roadmap.svg" alt="Roadmap"></a>
 </p>
 
 <p align="center">
   <sub><b>B.Sc. Data Science</b>, Alexandria University (CGPA 3.76) · <b>Instructor</b> in data analysis (SQL, Python, Power BI, Tableau) · <b>Andalusia Excellence Award</b></sub>
 </p>
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/proof-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/proof-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/proof-dark.svg"><img src="assets/proof-light.svg" width="100%" alt="About 100 tables in one governed master-data app. 0.03% reconciliation gap, service to billing. 13 flows running the project management module. 14 rules an AI report must pass before release."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/numbers-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/numbers-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg"><img src="assets/numbers-light.svg" width="100%" alt="About 100 tables in one governed master-data app. 0.03% reconciliation gap, service to billing. 13 flows running the project management module. 14 rules an AI report must pass before release."></picture>
 
 ## What I build
 
