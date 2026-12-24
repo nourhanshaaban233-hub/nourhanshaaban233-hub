@@ -1,14 +1,16 @@
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/hero-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Nourhan Aly El-Deweek. I turn messy enterprise data into decisions people trust. Senior Data Solutions Architect, healthcare. Alexandria, Egypt."></picture>
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/proof-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/proof-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/proof-dark.svg"><img src="assets/proof-light.svg" width="100%" alt="About 100 tables in one governed master-data app. 0.03% reconciliation gap, service to billing. 13 flows running the project management module. 14 rules an AI report must pass before release."></picture>
-
-<p>
-  <a href="https://www.linkedin.com/in/nourhan-aly-el-deweek-09853a221"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" height="44" alt="LinkedIn"></picture></a>
-  <a href="mailto:nourhanshaaban233@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><img src="assets/button-email-light.svg" height="44" alt="Email"></picture></a>
-  <a href="https://github.com/users/nourhanshaaban233-hub/projects/1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-roadmap-dark.svg"><img src="assets/button-roadmap-light.svg" height="44" alt="Roadmap"></picture></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/nourhan-aly-el-deweek-09853a221"><img src="assets/badges/linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:nourhanshaaban233@gmail.com"><img src="assets/badges/email.svg" alt="Email"></a>
+  <a href="https://github.com/users/nourhanshaaban233-hub/projects/1"><img src="assets/badges/roadmap.svg" alt="Roadmap"></a>
 </p>
 
-**Andalusia Excellence Award** · **B.Sc. Data Science**, Alexandria University (CGPA 3.76) · **Instructor** in data analysis (SQL, Python, Power BI, Tableau)
+<p align="center">
+  <b>B.Sc. Data Science</b>, Alexandria University (CGPA 3.76) · <b>Instructor</b> in data analysis (SQL, Python, Power BI, Tableau) · <b>Andalusia Excellence Award</b>
+</p>
+
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/proof-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/proof-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/proof-dark.svg"><img src="assets/proof-light.svg" width="100%" alt="About 100 tables in one governed master-data app. 0.03% reconciliation gap, service to billing. 13 flows running the project management module. 14 rules an AI report must pass before release."></picture>
 
 ## What I build
 
