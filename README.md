@@ -1,35 +1,36 @@
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/banner-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Nourhan Aly El-Deweek. I turn messy enterprise data into decisions people trust. Senior Data Solutions Architect, healthcare. Alexandria, Egypt."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/top/banner-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/top/banner-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/top/banner-dark.svg"><img src="assets/top/banner-light.svg" width="100%" alt="Nourhan Aly El-Deweek. I turn messy enterprise data into decisions people trust. Senior Data Solutions Architect, healthcare. Alexandria, Egypt."></picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nourhan-aly-el-deweek-09853a221"><img src="assets/badges/link-linkedin.svg" alt="LinkedIn"></a>
-  <a href="mailto:nourhanshaaban233@gmail.com"><img src="assets/badges/link-email.svg" alt="Email"></a>
-  <a href="https://github.com/users/nourhanshaaban233-hub/projects/1"><img src="assets/badges/link-roadmap.svg" alt="Roadmap"></a>
+  <a href="https://www.linkedin.com/in/nourhan-aly-el-deweek-09853a221"><img src="assets/links/linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:nourhanshaaban233@gmail.com"><img src="assets/links/email.svg" alt="Email"></a>
+  <a href="https://github.com/users/nourhanshaaban233-hub/projects/1"><img src="assets/links/roadmap.svg" alt="Roadmap"></a>
 </p>
 
 <p align="center">
-  <sub><b>B.Sc. Data Science</b>, Alexandria University (CGPA 3.76) · <b>Instructor</b> in data analysis (SQL, Python, Power BI, Tableau) · <b>Andalusia Excellence Award</b></sub>
+  <b>B.Sc. Data Science</b>, Alexandria University (CGPA 3.76)<br><b>Instructor</b> in data analysis (SQL, Python, Power BI, Tableau) · <b>Andalusia Excellence Award</b>
 </p>
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/numbers-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/numbers-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg"><img src="assets/numbers-light.svg" width="100%" alt="About 100 tables in one governed master-data app. 0.03% reconciliation gap, service to billing. 13 flows running the project management module. 14 rules an AI report must pass before release."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/top/numbers-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/top/numbers-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/top/numbers-dark.svg"><img src="assets/top/numbers-light.svg" width="100%" alt="About 100 tables in one governed master-data app. 0.03% reconciliation gap, service to billing. 13 flows running the project management module. 14 rules an AI report must pass before release."></picture>
 
 ## What I build
 
 I'm the architect behind the data platform a **multi-entity healthcare group** runs on, across hospitals in **Egypt and KSA**.
 
 <p align="center">
-  <a href="https://github.com/nourhanshaaban233-hub/power-platform-dataverse-solutions"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/area-data-dark.svg"><img src="assets/area-data-light.svg" width="412" alt="Data: One governed model. Dataverse models, master data, semantic layers, KPI catalogues"></picture></a>
-  <a href="https://github.com/nourhanshaaban233-hub/power-bi-dashboards-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/area-bi-dark.svg"><img src="assets/area-bi-light.svg" width="412" alt="BI: Numbers that reconcile. Composite models, DAX and Power Query at scale"></picture></a>
-  <a href="https://github.com/nourhanshaaban233-hub/sharepoint-m365-business-apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/area-apps-dark.svg"><img src="assets/area-apps-light.svg" width="412" alt="Apps: Work that moves by itself. Power Apps, SPFx, automation, SharePoint and Teams governance"></picture></a>
-  <a href="https://github.com/nourhanshaaban233-hub/ai-agent-skills-enterprise-reporting"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/area-ai-dark.svg"><img src="assets/area-ai-light.svg" width="412" alt="AI: Answers, not guesses. LLM agents that answer from approved measures, with checks"></picture></a>
+  <a href="https://github.com/nourhanshaaban233-hub/power-platform-dataverse-solutions"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/top/area-data-dark.svg"><img src="assets/top/area-data-light.svg" width="412" alt="Data: One governed model. Dataverse models, master data, semantic layers, KPI catalogues"></picture></a>
+  <a href="https://github.com/nourhanshaaban233-hub/power-bi-dashboards-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/top/area-bi-dark.svg"><img src="assets/top/area-bi-light.svg" width="412" alt="BI: Numbers that reconcile. Composite models, DAX and Power Query at scale"></picture></a>
+  <a href="https://github.com/nourhanshaaban233-hub/sharepoint-m365-business-apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/top/area-apps-dark.svg"><img src="assets/top/area-apps-light.svg" width="412" alt="Apps: Work that moves by itself. Power Apps, SPFx, automation, SharePoint and Teams governance"></picture></a>
+  <a href="https://github.com/nourhanshaaban233-hub/ai-agent-skills-enterprise-reporting"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/top/area-ai-dark.svg"><img src="assets/top/area-ai-light.svg" width="412" alt="AI: Answers, not guesses. LLM agents that answer from approved measures, with checks"></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/how-it-fits-dark.svg"><img src="assets/how-it-fits-light.svg" width="100%" alt="How the work fits together: sources, pipelines, governed model, then Power BI, Power Apps and AI agents, then decisions"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/top/flow-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/top/flow-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/top/flow-dark.svg"><img src="assets/top/flow-light.svg" width="100%" alt="How the work fits together: sources, pipelines, governed model, then Power BI, Power Apps and AI agents, then decisions"></picture>
 
 ## Toolbox
 
 <p align="center"><img src="assets/toolbox.svg" alt="Python, PyTorch, TensorFlow, scikit-learn, Anaconda, Flask, JavaScript, TypeScript, HTML, CSS, Azure, PowerShell, Git, GitHub, VS Code"></p>
 <p align="center">
-  <img src="assets/badges/power-bi.svg" alt="Power BI"> <img src="assets/badges/power-apps.svg" alt="Power Apps"> <img src="assets/badges/dataverse.svg" alt="Dataverse"> <img src="assets/badges/power-automate.svg" alt="Power Automate"> <img src="assets/badges/sharepoint.svg" alt="SharePoint and SPFx"> <img src="assets/badges/sql-server.svg" alt="SQL Server"> <img src="assets/badges/neo4j.svg" alt="Neo4j"> <img src="assets/badges/langchain.svg" alt="LangChain"> <img src="assets/badges/llms.svg" alt="Claude and LLMs"> <img src="assets/badges/streamlit.svg" alt="Streamlit">
+  <img src="assets/tools/power-bi.svg" alt="Power BI"> <img src="assets/tools/power-apps.svg" alt="Power Apps"> <img src="assets/tools/dataverse.svg" alt="Dataverse"> <img src="assets/tools/power-automate.svg" alt="Power Automate"> <img src="assets/tools/sharepoint.svg" alt="SharePoint and SPFx"><br>
+  <img src="assets/tools/sql-server.svg" alt="SQL Server"> <img src="assets/tools/neo4j.svg" alt="Neo4j"> <img src="assets/tools/langchain.svg" alt="LangChain"> <img src="assets/tools/llms.svg" alt="Claude and LLMs"> <img src="assets/tools/streamlit.svg" alt="Streamlit">
 </p>
 
 ## Selected work
@@ -39,23 +40,23 @@ The demos run in your browser, nothing to install. The business demos use synthe
 ### Business platforms and dashboards
 
 <p align="center">
-  <a href="https://nourhanshaaban233-hub.github.io/power-bi-dashboards-portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-power-bi-dark.svg"><img src="assets/card-power-bi-light.svg" width="412" alt="Power BI Dashboards: 5 live dashboards. Open the demo"></picture></a>
-  <a href="https://nourhanshaaban233-hub.github.io/power-platform-dataverse-solutions/project-management-module/prototype.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-project-module-dark.svg"><img src="assets/card-project-module-light.svg" width="412" alt="Strategic Project Management: 22 tables, 13 flows. Open the demo"></picture></a>
-  <a href="https://nourhanshaaban233-hub.github.io/power-platform-dataverse-solutions/enterprise-taxonomy-app/prototype.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-taxonomy-dark.svg"><img src="assets/card-taxonomy-light.svg" width="412" alt="Enterprise Taxonomy App: about 100 tables, about 40 mini-apps. Open the demo"></picture></a>
-  <a href="https://github.com/nourhanshaaban233-hub/power-platform-dataverse-solutions/tree/main/strategy-execution-cycle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-strategy-dark.svg"><img src="assets/card-strategy-light.svg" width="412" alt="Strategy Execution Cycle: about 40 connected tables. See the project"></picture></a>
-  <a href="https://github.com/nourhanshaaban233-hub/power-bi-dashboards-portfolio/tree/main/service-leakage-pipeline-semantic-model"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-leakage-dark.svg"><img src="assets/card-leakage-light.svg" width="412" alt="Service Leakage Pipeline: 0.03% reconciliation gap. See the project"></picture></a>
-  <a href="https://nourhanshaaban233-hub.github.io/team-monitor-dashboard/prototype/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-team-monitor-dark.svg"><img src="assets/card-team-monitor-light.svg" width="412" alt="Team Monitor Dashboard: 8 screens and a one-click Excel report. Open the demo"></picture></a>
-  <a href="https://nourhanshaaban233-hub.github.io/report-approval-cycle/prototype/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-report-approval-dark.svg"><img src="assets/card-report-approval-light.svg" width="412" alt="Report Approval Cycle: 6 statuses and full history. Open the demo"></picture></a>
-  <a href="https://nourhanshaaban233-hub.github.io/sharepoint-m365-business-apps/department-workspace-homepage/prototype.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-homepage-dark.svg"><img src="assets/card-homepage-light.svg" width="412" alt="Department Homepage: 1 template for all departments. Open the demo"></picture></a>
+  <a href="https://nourhanshaaban233-hub.github.io/power-bi-dashboards-portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/power-bi-dark.svg"><img src="assets/cards/power-bi-light.svg" width="412" alt="Power BI Dashboards: 5 live dashboards. Open the demo"></picture></a>
+  <a href="https://nourhanshaaban233-hub.github.io/power-platform-dataverse-solutions/project-management-module/prototype.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-module-dark.svg"><img src="assets/cards/project-module-light.svg" width="412" alt="Strategic Project Management: 22 tables, 13 flows. Open the demo"></picture></a>
+  <a href="https://nourhanshaaban233-hub.github.io/power-platform-dataverse-solutions/enterprise-taxonomy-app/prototype.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/taxonomy-dark.svg"><img src="assets/cards/taxonomy-light.svg" width="412" alt="Enterprise Taxonomy App: about 100 tables, about 40 mini-apps. Open the demo"></picture></a>
+  <a href="https://github.com/nourhanshaaban233-hub/power-platform-dataverse-solutions/tree/main/strategy-execution-cycle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/strategy-dark.svg"><img src="assets/cards/strategy-light.svg" width="412" alt="Strategy Execution Cycle: about 40 connected tables. See the project"></picture></a>
+  <a href="https://github.com/nourhanshaaban233-hub/power-bi-dashboards-portfolio/tree/main/service-leakage-pipeline-semantic-model"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/leakage-dark.svg"><img src="assets/cards/leakage-light.svg" width="412" alt="Service Leakage Pipeline: 0.03% reconciliation gap. See the project"></picture></a>
+  <a href="https://nourhanshaaban233-hub.github.io/team-monitor-dashboard/prototype/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/team-monitor-dark.svg"><img src="assets/cards/team-monitor-light.svg" width="412" alt="Team Monitor Dashboard: 8 screens and a one-click Excel report. Open the demo"></picture></a>
+  <a href="https://nourhanshaaban233-hub.github.io/report-approval-cycle/prototype/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/report-approval-dark.svg"><img src="assets/cards/report-approval-light.svg" width="412" alt="Report Approval Cycle: 6 statuses and full history. Open the demo"></picture></a>
+  <a href="https://nourhanshaaban233-hub.github.io/sharepoint-m365-business-apps/department-workspace-homepage/prototype.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/homepage-dark.svg"><img src="assets/cards/homepage-light.svg" width="412" alt="Department Homepage: 1 template for all departments. Open the demo"></picture></a>
 </p>
 
 ### AI and machine learning
 
 <p align="center">
-  <a href="https://github.com/nourhanshaaban233-hub/ai-agent-skills-enterprise-reporting"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ai-agents-dark.svg"><img src="assets/card-ai-agents-light.svg" width="412" alt="AI Agents for Executive Reports: 14-rule quality gate. See the project"></picture></a>
-  <a href="https://nourhanshaaban233-hub.github.io/opd-intelligence-assistant/prototype/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-opd-dark.svg"><img src="assets/card-opd-light.svg" width="412" alt="OPD Intelligence Assistant: 4 AI agents, 16 tools. Open the demo"></picture></a>
-  <a href="https://nourhanshaaban233-hub.github.io/disaster-damage-assessment-satellite-ai/prototype/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-seismic-dark.svg"><img src="assets/card-seismic-light.svg" width="412" alt="Satellite Damage Assessment: 0.74 F1 for finding buildings. Open the demo"></picture></a>
-  <a href="https://github.com/nourhanshaaban233-hub/scene-image-classification-cnn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-scene-dark.svg"><img src="assets/card-scene-light.svg" width="412" alt="Scene Classification: 6th place in the Sprints AI contest. See the project"></picture></a>
+  <a href="https://github.com/nourhanshaaban233-hub/ai-agent-skills-enterprise-reporting"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ai-agents-dark.svg"><img src="assets/cards/ai-agents-light.svg" width="412" alt="AI Agents for Executive Reports: 14-rule quality gate. See the project"></picture></a>
+  <a href="https://nourhanshaaban233-hub.github.io/opd-intelligence-assistant/prototype/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/opd-dark.svg"><img src="assets/cards/opd-light.svg" width="412" alt="OPD Intelligence Assistant: 4 AI agents, 16 tools. Open the demo"></picture></a>
+  <a href="https://nourhanshaaban233-hub.github.io/disaster-damage-assessment-satellite-ai/prototype/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/seismic-dark.svg"><img src="assets/cards/seismic-light.svg" width="412" alt="Satellite Damage Assessment: 0.74 F1 for finding buildings. Open the demo"></picture></a>
+  <a href="https://github.com/nourhanshaaban233-hub/scene-image-classification-cnn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/scene-dark.svg"><img src="assets/cards/scene-light.svg" width="412" alt="Scene Classification: 6th place in the Sprints AI contest. See the project"></picture></a>
 </p>
 
 ## All projects
