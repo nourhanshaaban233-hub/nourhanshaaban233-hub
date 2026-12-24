@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <b>B.Sc. Data Science</b>, Alexandria University (CGPA 3.76) · <b>Instructor</b> in data analysis (SQL, Python, Power BI, Tableau) · <b>Andalusia Excellence Award</b>
+  <sub><b>B.Sc. Data Science</b>, Alexandria University (CGPA 3.76) · <b>Instructor</b> in data analysis (SQL, Python, Power BI, Tableau) · <b>Andalusia Excellence Award</b></sub>
 </p>
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/proof-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/proof-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/proof-dark.svg"><img src="assets/proof-light.svg" width="100%" alt="About 100 tables in one governed master-data app. 0.03% reconciliation gap, service to billing. 13 flows running the project management module. 14 rules an AI report must pass before release."></picture>
