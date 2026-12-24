@@ -36,13 +36,26 @@ I'm the architect behind the data platform a **multi-entity healthcare group** r
 
 The demos run in your browser, nothing to install. The business demos use synthetic data only.
 
+### Business platforms and dashboards
+
 <p align="center">
   <a href="https://nourhanshaaban233-hub.github.io/power-bi-dashboards-portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-power-bi-dark.svg"><img src="assets/card-power-bi-light.svg" width="412" alt="Power BI Dashboards: 5 live dashboards. Open the demo"></picture></a>
   <a href="https://nourhanshaaban233-hub.github.io/power-platform-dataverse-solutions/project-management-module/prototype.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-project-module-dark.svg"><img src="assets/card-project-module-light.svg" width="412" alt="Strategic Project Management: 22 tables, 13 flows. Open the demo"></picture></a>
-  <a href="https://github.com/nourhanshaaban233-hub/power-bi-dashboards-portfolio/tree/main/service-leakage-pipeline-semantic-model"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-leakage-dark.svg"><img src="assets/card-leakage-light.svg" width="412" alt="Service Leakage Pipeline: 0.03% reconciliation gap. See the project"></picture></a>
-  <a href="https://github.com/nourhanshaaban233-hub/ai-agent-skills-enterprise-reporting"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ai-agents-dark.svg"><img src="assets/card-ai-agents-light.svg" width="412" alt="AI Agents for Executive Reports: 14-rule quality gate. See the project"></picture></a>
   <a href="https://nourhanshaaban233-hub.github.io/power-platform-dataverse-solutions/enterprise-taxonomy-app/prototype.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-taxonomy-dark.svg"><img src="assets/card-taxonomy-light.svg" width="412" alt="Enterprise Taxonomy App: about 100 tables, about 40 mini-apps. Open the demo"></picture></a>
+  <a href="https://github.com/nourhanshaaban233-hub/power-platform-dataverse-solutions/tree/main/strategy-execution-cycle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-strategy-dark.svg"><img src="assets/card-strategy-light.svg" width="412" alt="Strategy Execution Cycle: about 40 connected tables. See the project"></picture></a>
+  <a href="https://github.com/nourhanshaaban233-hub/power-bi-dashboards-portfolio/tree/main/service-leakage-pipeline-semantic-model"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-leakage-dark.svg"><img src="assets/card-leakage-light.svg" width="412" alt="Service Leakage Pipeline: 0.03% reconciliation gap. See the project"></picture></a>
+  <a href="https://nourhanshaaban233-hub.github.io/team-monitor-dashboard/prototype/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-team-monitor-dark.svg"><img src="assets/card-team-monitor-light.svg" width="412" alt="Team Monitor Dashboard: 8 screens and a one-click Excel report. Open the demo"></picture></a>
+  <a href="https://nourhanshaaban233-hub.github.io/report-approval-cycle/prototype/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-report-approval-dark.svg"><img src="assets/card-report-approval-light.svg" width="412" alt="Report Approval Cycle: 6 statuses and full history. Open the demo"></picture></a>
+  <a href="https://nourhanshaaban233-hub.github.io/sharepoint-m365-business-apps/department-workspace-homepage/prototype.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-homepage-dark.svg"><img src="assets/card-homepage-light.svg" width="412" alt="Department Homepage: 1 template for all departments. Open the demo"></picture></a>
+</p>
+
+### AI and machine learning
+
+<p align="center">
+  <a href="https://github.com/nourhanshaaban233-hub/ai-agent-skills-enterprise-reporting"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ai-agents-dark.svg"><img src="assets/card-ai-agents-light.svg" width="412" alt="AI Agents for Executive Reports: 14-rule quality gate. See the project"></picture></a>
+  <a href="https://nourhanshaaban233-hub.github.io/opd-intelligence-assistant/prototype/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-opd-dark.svg"><img src="assets/card-opd-light.svg" width="412" alt="OPD Intelligence Assistant: 4 AI agents, 16 tools. Open the demo"></picture></a>
   <a href="https://nourhanshaaban233-hub.github.io/disaster-damage-assessment-satellite-ai/prototype/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-seismic-dark.svg"><img src="assets/card-seismic-light.svg" width="412" alt="Satellite Damage Assessment: 0.74 F1 for finding buildings. Open the demo"></picture></a>
+  <a href="https://github.com/nourhanshaaban233-hub/scene-image-classification-cnn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-scene-dark.svg"><img src="assets/card-scene-light.svg" width="412" alt="Scene Classification: 6th place in the Sprints AI contest. See the project"></picture></a>
 </p>
 
 ## All projects
