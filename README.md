@@ -16,12 +16,12 @@
 
 I'm the architect behind the data platform a **multi-entity healthcare group** runs on, across hospitals in **Egypt and KSA**.
 
-| Area | What I do |
-|:--|:--|
-| **Data** | Dataverse models, master data, semantic layers and KPI catalogues |
-| **BI** | Composite models, DAX and Power Query at scale, and numbers that reconcile |
-| **Apps** | Power Apps, SharePoint and Teams governance, SPFx and automation |
-| **AI** | LLM agents that answer from approved measures in a knowledge graph, not guesses |
+<p align="center">
+  <a href="https://github.com/nourhanshaaban233-hub/power-platform-dataverse-solutions"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/area-data-dark.svg"><img src="assets/area-data-light.svg" width="412" alt="Data: One governed model. Dataverse models, master data, semantic layers, KPI catalogues"></picture></a>
+  <a href="https://github.com/nourhanshaaban233-hub/power-bi-dashboards-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/area-bi-dark.svg"><img src="assets/area-bi-light.svg" width="412" alt="BI: Numbers that reconcile. Composite models, DAX and Power Query at scale"></picture></a>
+  <a href="https://github.com/nourhanshaaban233-hub/sharepoint-m365-business-apps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/area-apps-dark.svg"><img src="assets/area-apps-light.svg" width="412" alt="Apps: Work that moves by itself. Power Apps, SPFx, automation, SharePoint and Teams governance"></picture></a>
+  <a href="https://github.com/nourhanshaaban233-hub/ai-agent-skills-enterprise-reporting"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/area-ai-dark.svg"><img src="assets/area-ai-light.svg" width="412" alt="AI: Answers, not guesses. LLM agents that answer from approved measures, with checks"></picture></a>
+</p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/how-it-fits-dark.svg"><img src="assets/how-it-fits-light.svg" width="100%" alt="How the work fits together: sources, pipelines, governed model, then Power BI, Power Apps and AI agents, then decisions"></picture>
 
