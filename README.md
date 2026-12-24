@@ -62,7 +62,7 @@ The demos run in your browser, nothing to install. The business demos use synthe
 </details>
 
 <details>
-<summary><b>Microsoft 365, Power BI and Power Platform</b> · 8 projects</summary>
+<summary><b>Microsoft 365, Power BI and Power Platform</b> · 9 projects</summary>
 <br>
 
 | Project | What it does | Result |
@@ -74,6 +74,7 @@ The demos run in your browser, nothing to install. The business demos use synthe
 | **[Enterprise Taxonomy App](https://github.com/nourhanshaaban233-hub/power-platform-dataverse-solutions/tree/main/enterprise-taxonomy-app)** | Governed master data: organisation, clinical, process and KPI taxonomies, synced to a knowledge graph | ~100 tables. [Live demo](https://nourhanshaaban233-hub.github.io/power-platform-dataverse-solutions/enterprise-taxonomy-app/prototype.html) |
 | **[Department Workspace Homepage](https://github.com/nourhanshaaban233-hub/sharepoint-m365-business-apps/tree/main/department-workspace-homepage)** | One data-driven SharePoint homepage for every department: smart uploader, due-date calendar, page analytics | [Live demo](https://nourhanshaaban233-hub.github.io/sharepoint-m365-business-apps/department-workspace-homepage/prototype.html) |
 | **[Report Approval Cycle](https://github.com/nourhanshaaban233-hub/report-approval-cycle)** | One SharePoint page to submit, review and track reports: an approval chain for each folder, comments and a final CEO decision | Pilot stage. [Live demo](https://nourhanshaaban233-hub.github.io/report-approval-cycle/prototype/) |
+| **[Team Monitor Dashboard](https://github.com/nourhanshaaban233-hub/team-monitor-dashboard)** | One page for a team's hours, tasks, sprint planning and project stages, on Azure DevOps data | 8 screens and an Excel report. [Live demo](https://nourhanshaaban233-hub.github.io/team-monitor-dashboard/prototype/) |
 | **[SharePoint and M365 Business Apps](https://github.com/nourhanshaaban233-hub/sharepoint-m365-business-apps)** | Automatic report-compliance scoring, strategic task manager, smart uploader and an SPFx command set | Flask, SharePoint REST, SPFx |
 
 </details>
